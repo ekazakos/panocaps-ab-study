@@ -401,6 +401,14 @@
   ]).then(([m, c]) => {
     manifest = m;
     calibration = c;
+    // If the URL carries ?pid=..., pre-fill and lock the participant field so
+    // each person has a personalised link they cannot accidentally edit.
+    const urlPid = (new URLSearchParams(location.search).get("pid") || "").trim();
+    if (urlPid) {
+      els.participant.value = urlPid;
+      els.participant.readOnly = true;
+      els.participant.title = "Participant ID set from your personalised link.";
+    }
     refreshWelcomeMeta();
   }).catch((e) => {
     els.welcomeMeta.textContent = `Error loading study data: ${e.message}`;

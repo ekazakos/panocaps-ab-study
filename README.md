@@ -45,6 +45,31 @@ python3 -m http.server 8000
 2. **Settings → Pages → Source: Deploy from a branch → `main` / `/ (root)`**.
 3. After a minute the site is at `https://<user>.github.io/<repo>/`.
 
+## Participant IDs
+
+The interface reads `?pid=...` from the URL and locks it into the participant field, so each person gets a personalised link with no typing and no typos:
+
+```
+https://ekazakos.github.io/panocaps-ab-study/?pid=P07
+```
+
+Recommended workflow:
+
+1. Decide on opaque IDs (`P01`..`P15`).
+2. Keep a private mapping from name/email → ID in a file you control (do **not** commit it). Example:
+   ```
+   alice  P01
+   bob    P02
+   ```
+3. Send each participant their unique URL.
+
+To generate the URLs in bulk:
+```bash
+seq -f "P%02g" 1 15 | awk '{print "https://ekazakos.github.io/panocaps-ab-study/?pid="$1}'
+```
+
+If someone visits the bare URL (no `?pid=`), they can still type an ID manually — handy for testing.
+
 ## Collect responses
 
 Two options. The interface always offers a **Download JSON** button as a backup; the question is whether to also auto-POST.

@@ -71,6 +71,12 @@ h1 { font-size: 22px; margin: 0 0 10px; }
   outline: none;
 }
 .field input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(42,59,143,.15); }
+.field input[readonly] {
+  background: #f4f4f7;
+  color: var(--muted);
+  cursor: not-allowed;
+}
+.field input[readonly]:focus { border-color: var(--line); box-shadow: none; }
 
 .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
 
