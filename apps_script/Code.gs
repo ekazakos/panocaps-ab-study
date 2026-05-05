@@ -15,7 +15,7 @@
  * response JSON in the last column. Analysis happens offline in Python.
  */
 
-const SHEET_ID = "PASTE_SHEET_ID_HERE";
+const SHEET_ID = "1colq7LksRR5jfXMVcLs4kzD2z9oIcNJ1Eg76YgVrfEg";
 const SHEET_NAME = "submissions";
 const HEADERS = [
   "received_at",
