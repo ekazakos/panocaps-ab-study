@@ -315,16 +315,21 @@
       return;
     }
     const saved = loadSession(id);
-    if (saved && saved.responses.length < saved.schedule.length) {
-      els.resumeBtn.hidden = false;
-      const stage = saved.calibration_seen ? "study" : "calibration";
-      els.welcomeMeta.textContent = `Saved progress found (${stage}): ${saved.responses.length} / ${saved.schedule.length} pairs answered.`;
-    } else if (saved && saved.responses.length >= saved.schedule.length) {
-      els.resumeBtn.hidden = true;
-      els.welcomeMeta.textContent = "You already finished this study on this browser. Click Start to redo it.";
-    } else {
+    if (!saved) {
       els.resumeBtn.hidden = true;
       els.welcomeMeta.textContent = "";
+      return;
+    }
+    if (saved.responses.length < saved.schedule.length) {
+      els.resumeBtn.hidden = false;
+      const stage = saved.calibration_seen ? "study" : "calibration";
+      els.welcomeMeta.textContent = `Saved progress found (${stage}): ${saved.responses.length} / ${saved.schedule.length} pairs answered. Click Resume to continue.`;
+    } else if (!saved.submitted_at) {
+      els.resumeBtn.hidden = false;
+      els.welcomeMeta.textContent = "Saved session is complete but not yet submitted. Click Resume to submit (or download).";
+    } else {
+      els.resumeBtn.hidden = false;
+      els.welcomeMeta.textContent = "Saved session already submitted. Click Resume to download a copy, or Start to redo from scratch.";
     }
   }
 
