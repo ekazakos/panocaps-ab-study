@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caption A/B Study</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Caption A/B Study</div>
+    <div class="progress" id="progress" hidden>
+      <div class="progress-text"><span id="progress-label"></span> · <span id="progress-now">0</span> / <span id="progress-total">0</span></div>
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Welcome -->
+    <section class="card" id="welcome">
+      <h1>Which caption describes the image better?</h1>
+      <p>You will see <strong>100 images</strong>. For each image, two captions are shown side by side. You will rate them on three criteria:</p>
+      <ul class="tips">
+        <li><strong>Accuracy</strong> — does the caption avoid making things up that aren't in the image?</li>
+        <li><strong>Completeness</strong> — does the caption cover what's in the image?</li>
+        <li><strong>Overall preference</strong> — taking everything together, which caption do you prefer?</li>
+      </ul>
+      <p>Before you start, three short calibration examples will walk you through what we mean by each criterion. The captions' left/right order is randomised, and model identities are hidden.</p>
+      <p class="meta">Your progress is saved automatically — you can close the tab and resume later on the same browser. At the end, your responses are submitted automatically and you can also download a JSON backup.</p>
+      <label class="field">
+        <span>Your name or participant ID</span>
+        <input id="participant" type="text" autocomplete="off" placeholder="e.g. alice or P07" />
+      </label>
+      <div class="actions">
+        <button class="primary" id="start-btn">Start</button>
+        <button class="ghost" id="resume-btn" hidden>Resume previous session</button>
+      </div>
+      <p class="meta" id="welcome-meta"></p>
+    </section>
+
+    <!-- Calibration -->
+    <section class="card calibration" id="calibration" hidden>
+      <h1 id="cal-title"></h1>
+      <p class="cal-subtitle">This is a worked example — read it through, then click <em>Next</em>. The real study starts after the third example.</p>
+      <div class="image-wrap small">
+        <img id="cal-image" alt="Calibration image" />
+      </div>
+      <div class="captions">
+        <div class="caption-card readonly"><div class="caption-label">CAPTION A</div><div class="caption-text" id="cal-cap-a"></div></div>
+        <div class="caption-card readonly"><div class="caption-label">CAPTION B</div><div class="caption-text" id="cal-cap-b"></div></div>
+      </div>
+      <div class="verdict-block">
+        <div class="verdict-row"><span class="vlabel">Accuracy</span><span class="vbody" id="cal-v-acc"></span></div>
+        <div class="verdict-row"><span class="vlabel">Completeness</span><span class="vbody" id="cal-v-com"></span></div>
+        <div class="verdict-row"><span class="vlabel">Overall</span><span class="vbody" id="cal-v-ovr"></span></div>
+        <div class="takeaway"><strong>Take-away:</strong> <span id="cal-take"></span></div>
+      </div>
+      <div class="actions">
+        <button class="primary" id="cal-next-btn">Next</button>
+      </div>
+    </section>
+
+    <!-- Trial -->
+    <section class="trial" id="trial" hidden>
+      <div class="image-wrap">
+        <img id="trial-image" alt="Study image" />
+      </div>
+      <div class="captions">
+        <div class="caption-card"><div class="caption-label">CAPTION A</div><div class="caption-text" id="caption-left"></div></div>
+        <div class="caption-card"><div class="caption-label">CAPTION B</div><div class="caption-text" id="caption-right"></div></div>
+      </div>
+      <div class="criteria-block">
+        <div class="criterion-row" data-criterion="accuracy">
+          <div class="criterion-label">
+            <strong>Accuracy</strong>
+            <span class="criterion-help">No hallucinations or fabricated details</span>
+          </div>
+          <div class="criterion-buttons">
+            <button class="vote" data-criterion="accuracy" data-choice="left">A is better</button>
+            <button class="vote" data-criterion="accuracy" data-choice="tie">Tie</button>
+            <button class="vote" data-criterion="accuracy" data-choice="right">B is better</button>
+          </div>
+        </div>
+        <div class="criterion-row" data-criterion="completeness">
+          <div class="criterion-label">
+            <strong>Completeness</strong>
+            <span class="criterion-help">Covers more of what's in the image</span>
+          </div>
+          <div class="criterion-buttons">
+            <button class="vote" data-criterion="completeness" data-choice="left">A is better</button>
+            <button class="vote" data-criterion="completeness" data-choice="tie">Tie</button>
+            <button class="vote" data-criterion="completeness" data-choice="right">B is better</button>
+          </div>
+        </div>
+        <div class="criterion-row" data-criterion="overall">
+          <div class="criterion-label">
+            <strong>Overall preference</strong>
+            <span class="criterion-help">Which one would you rather have under this image?</span>
+          </div>
+          <div class="criterion-buttons">
+            <button class="vote" data-criterion="overall" data-choice="left">A is better</button>
+            <button class="vote" data-criterion="overall" data-choice="tie">Tie</button>
+            <button class="vote" data-criterion="overall" data-choice="right">B is better</button>
+          </div>
+        </div>
+      </div>
+      <div class="trial-actions">
+        <button class="primary" id="next-btn" disabled>Next image</button>
+        <span class="hint">Pick one button per row, then press <kbd>Enter</kbd> or <em>Next image</em>.</span>
+      </div>
+    </section>
+
+    <!-- Done -->
+    <section class="card" id="done" hidden>
+      <h1>All done — thank you!</h1>
+      <p id="done-summary"></p>
+      <p class="meta" id="submit-meta"></p>
+      <div class="actions">
+        <button class="primary" id="download-btn">Download results JSON</button>
+        <button class="ghost" id="copy-btn">Copy results to clipboard</button>
+      </div>
+      <details class="advanced">
+        <summary>Reset session (advanced)</summary>
+        <p>This deletes your saved progress for this participant ID on this browser. Use this only if you want to redo the study from scratch.</p>
+        <button class="danger" id="reset-btn">Reset session</button>
+      </details>
+    </section>
+  </main>
+
+  <footer class="footnote">PANORAMA caption study · responses are submitted automatically and can also be downloaded.</footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

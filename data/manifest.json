@@ -1,0 +1,917 @@
+{
+  "version": 1,
+  "seed": 42,
+  "n_samples": 100,
+  "models": [
+    "panorama",
+    "sa2va_orig",
+    "sa2va_ft"
+  ],
+  "anchor_model": "panorama",
+  "opponent_models": [
+    "sa2va_orig",
+    "sa2va_ft"
+  ],
+  "items": [
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000034",
+      "image_file": "images/ADE20K_pan__ADE_val_00000034.jpg",
+      "captions": {
+        "panorama": "A man with glasses wearing a dark checkered shirt stands with his arms crossed, looking at a series of framed pictures on a white wall .",
+        "sa2va_orig": "A man, referred to as ' person ', is standing beside a wall . On this wall, there are two pictures, picture-1 and picture-2 , which are hanging.",
+        "sa2va_ft": "A man wearing a maroon, long-sleeved shirt and glasses stands with his arms crossed, thoughtfully observing several framed pictures on a gallery wall . The wall features a cluster of four artworks, including a large, rectangular piece on the left, a small, square print above a slightly larger square print , and a square, black-framed abstract piece in the center. The white wall casts a long shadow beneath the art ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000099",
+      "image_file": "images/ADE20K_pan__ADE_val_00000099.jpg",
+      "captions": {
+        "panorama": "The image shows a bathroom with a dark tiled wall that transitions from black tiles around the tub to white tiles above. A white bathtub is positioned against the wall , with a white shower curtain featuring a striped blue and beige border, hanging to one side. To the left of the tub is a white toilet with its lid down, and a wooden door with brass fixtures is partially visible. On the right side of the tub , a white pedestal sink is placed, with a small, light blue bath mat visible on the dark tiled floor between the toilet and the sink .",
+        "sa2va_orig": "The image shows a bathroom with a toilet and a sink . The toilet is positioned beside the sink.",
+        "sa2va_ft": "In a bathroom with a dark tiled wall and a dark tiled floor , a white bathtub is positioned next to a white toilet and under a white ceiling . A white curtain with a striped towel hangs nearby, and a white corner sink is located in the right corner of the room."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000104",
+      "image_file": "images/ADE20K_pan__ADE_val_00000104.jpg",
+      "captions": {
+        "panorama": "This image shows a bathroom vanity area with light brown walls and a light brown tiled floor . An open door is visible in the background, with two white paneled doors seen through it. The vanity consists of a dark wood cabinet with a light brown marble countertop and an white undermount sink . Above the sink is a large wall mirror with a light fixture mounted on the ceiling above it.",
+        "sa2va_orig": "The image shows a bathroom with a sink on a counter . The counter is placed on a cabinet . Above the sink, there is a light fixture. The ceiling is positioned over the floor .",
+        "sa2va_ft": "This image shows a bathroom with light beige walls and a matching tiled floor . A wooden vanity cabinet with a granite countertop and an white undermount sink is positioned against the wall . Above the vanity , a large wall mirror is mounted on the wall , reflecting the light brown ceiling and a wall sconce with two frosted glass shades . A light fixture is also visible on the ceiling . An open doorway with two white paneled doors is visible in the background."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000107",
+      "image_file": "images/ADE20K_pan__ADE_val_00000107.jpg",
+      "captions": {
+        "panorama": "In a bathroom with a white tiled floor and a white ceiling , a white bathtub with chrome faucets is set against a textured pink and beige wall . A wooden desk with a red seat and a pink lamp stands near a plaid curtain beside a window , while a white towel hangs on a rack. A dark wooden vanity with open shelves is positioned between a large mirror and a white slatted towel radiator , with two wall sconces above the mirror and a small box on the desk .",
+        "sa2va_orig": "The image shows a large bathroom with a sink and a table . The table is placed on the floor . The bathroom features a red accent wall and a bathtub.",
+        "sa2va_ft": "This open-concept bathroom and living area features a striking white bathtub with chrome faucets set against a textured red wall . The room has a white tiled floor and a white ceiling . To the right, a vanity area includes a white countertop , a dark wood cabinet , and an undermount sink . A large mirror hangs above the vanity, illuminated by two sconces . Next to the vanity, a wooden desk with a small lamp and a framed picture on top is paired with a red leather ottoman . In the background, a small sitting area contains a striped armchair with a white cushion and a small table . A white radiator is mounted on the wall , and a curtain hangs on the far right."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000120",
+      "image_file": "images/ADE20K_pan__ADE_val_00000120.jpg",
+      "captions": {
+        "panorama": "A bedroom with light blue walls is decorated with a bed featuring a wicker headboard, covered with a light blue and gold patterned bedsheet and two pillows , propped with two pillows . A small wicker nightstand next to the bed holds a small angel figurine and a small lamp with a wicker shade . On the left, a larger wicker nightstand holds a small television , a small bird lamp , and a larger lamp with a wicker shade , all positioned beneath a large wicker-framed mirror . A framed painting hangs on the wall above the bed .",
+        "sa2va_orig": "The image shows a bed room with a bed attached to the wall . On the bed, there is a pillow . A TV is placed on a cabinet , which is also attached to the wall. A light is positioned beside the bed.",
+        "sa2va_ft": "A bedroom with light blue walls and a light-colored carpeted floor features a wicker bed frame with a blue and gold patterned comforter, four pillows , and four decorative cushions . A light-colored nightstand on the left holds a small, older model television and a lit lamp with a seashell base , while a matching nightstand on the right holds a similar lit lamp and a small clock . A larger framed picture hangs on the wall above the headboard, and a large, woven framed mirror leans against the wall on a small surface to the left of the television ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000142",
+      "image_file": "images/ADE20K_pan__ADE_val_00000142.jpg",
+      "captions": {
+        "panorama": "In a bedroom with light-colored walls and a dark carpeted floor , a bed with a light wood frame is covered with a striped comforter. Above the bed , two windows are adorned with two red and black patterned valances . A small wooden nightstand is positioned next to the bed , and a painting of a night sky with a crescent moon and stars hangs on the wall . The room is illuminated by a light fixture in the white ceiling .",
+        "sa2va_orig": "The image shows a bed room with a bed placed on a rug . There is a window hanging from the wall . The bed is positioned in front of the window.",
+        "sa2va_ft": "In a cozy bedroom with light-colored walls and a dark blue carpeted floor , a bed with a light wood frame is neatly made with blue and white striped comforters. The bed is flanked by two matching light wood nightstands , and a small wooden shelf is mounted on the wall above the right nightstand . On the far wall , a painting of a starry night sky hangs between two windows with red patterned valances . A wooden cabinet is visible in the corner on the right, and a white cabinet is partially visible in the bottom right corner of the room. The space is illuminated by a light fixture on the ceiling ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000148",
+      "image_file": "images/ADE20K_pan__ADE_val_00000148.jpg",
+      "captions": {
+        "panorama": "A bedroom with white walls and a light-colored carpeted floor features a bed with a light wood, slatted headboard covered with a beige, quilted bedspread and two white pillows with two dark brown cushions at the front, with a small, dark nightstand holding a lamp with a dark shade and a stack of books placed on top of it, while a dark, wall-mounted lamp hangs above the headboard and a light wood door is visible on the right.",
+        "sa2va_orig": "The image shows a bed room with a bed attached to the wall . The bed is neatly made with a white and brown comforter. A light is hanging from the wall above the bed.",
+        "sa2va_ft": "A light wood bed with a striped headboard is dressed with a beige patterned bedspread and two white pillows , resting against a white wall . The bed is flanked by a small, gold-colored metal side table on the left, which holds a dark brown table lamp and a stack of books , and a plain wooden door on the right. A black and white striped wall sconce hangs on the wall above the bed ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000274",
+      "image_file": "images/ADE20K_pan__ADE_val_00000274.jpg",
+      "captions": {
+        "panorama": "A conference room is set up with a large, rectangular wooden table and nine swivel chairs with dark upholstered backs, all on a dark green carpeted floor . The room has a light-colored wall with a wooden baseboard and a long bank of five large windows covered by white blinds .",
+        "sa2va_orig": "The image shows a large, empty conference room with a long table surrounded by chair s. The room features window -blind and wall features. The chairs are placed on a rug , and the table is positioned on the same rug.",
+        "sa2va_ft": "A conference room features a large, rectangular wooden table with a white top, surrounded by several office chairs with high backs and five-wheeled bases . The room has white walls and a dark green carpeted floor . In the background, large windows are covered by vertical blinds ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000320",
+      "image_file": "images/ADE20K_pan__ADE_val_00000320.jpg",
+      "captions": {
+        "panorama": "A large, dark wood rectangular dining table is surrounded by six matching dark wood chairs with blue upholstered seats and backs, all set on a light-colored floor . In the background, a dark green wall is visible, featuring a large framed picture and a table lamp with a white shade . To the right, a dark wood sideboard holds a small decorative box and a potted plant . A wooden door and a window with plaid curtains are also visible in the background.",
+        "sa2va_orig": "a wooden chair with a blue cushion is sitting at a table . the chair on the right is the closest to the camera .",
+        "sa2va_ft": "This image shows a polished wooden dining table surrounded by six dining chairs with wooden frames and blue upholstered backs . The room has green walls , a light-colored floor , and a dark wood sideboard . In the corner, there is a table lamp with a white shade and a framed picture hanging on the wall . A tall, dark wooden cabinet is visible behind the table , and a green and blue plaid curtain hangs on the left."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000322",
+      "image_file": "images/ADE20K_pan__ADE_val_00000322.jpg",
+      "captions": {
+        "panorama": "A large, dark wood china cabinet with glass-fronted doors stands against a white wall , while a large, dark wood dining table surrounded by four matching dark wood chairs sits on a light-colored floor . A chandelier hangs from a white ceiling near a window with white vertical blinds .",
+        "sa2va_orig": "The image shows a dining table with a chair placed beside it. The chair is also positioned in front of a window-blind . Above the dining table, there is a light hanging from the ceiling .",
+        "sa2va_ft": "This eye-level shot shows a formal dining room with off-white walls and a white ceiling . The main piece of furniture is a large, dark wood china cabinet with ornate glass-fronted doors and drawers. In front of the china cabinet is a large, dark wood dining table set with four matching dark wood chairs . A large, ornate chandelier hangs from the ceiling over the table . To the right, a window covered by white vertical blinds lets in natural light. A small section of the floor is visible in the foreground."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000381",
+      "image_file": "images/ADE20K_pan__ADE_val_00000381.jpg",
+      "captions": {
+        "panorama": "A black car with a white roof is parked on a paved driveway in front of a house with a red brick lower half and a white garage door . A large green bush is visible to the right of the driveway, and a silver pole is attached to the house. In the background, green trees are visible under a light blue sky .",
+        "sa2va_orig": "A black car is parked on the road . The car is positioned in front of a house . A tree is located beside the house.",
+        "sa2va_ft": "A person is driving a black car on a paved driveway in front of a house with a tan garage door , with green trees and bushes visible around the property."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000434",
+      "image_file": "images/ADE20K_pan__ADE_val_00000434.jpg",
+      "captions": {
+        "panorama": "A large bed with a dark red headboard is covered with a quilted tan and brown comforter and is flanked by two dark wooden nightstands . The nightstand on the left holds a small clock , and the nightstand on the right holds a tall lamp with a dark base and a white shade . Between the nightstands , a framed picture hangs on the light-colored wall . To the left of the bed , a light brown armchair sits on the dark reddish-brown carpeted floor . A tall floor lamp with a white shade stands in the corner. The room has a white ceiling and a partially visible white door in the foreground.",
+        "sa2va_orig": "The image shows a bed room with a bed on the floor . There is a chair placed beside the bed. A light is hanging from the wall .",
+        "sa2va_ft": "A large bed with a dark wood, arched headboard and a patterned tan and brown comforter sits on a dark reddish-brown carpeted floor in a room with off-white walls . The bed is flanked by two wooden nightstands , each holding a tall lamp with a white shade . Above the bed , a framed picture with a dark border hangs on the wall . To the left of the bed , a light-colored armchair sits near a small dark stool , and a curved metal coat rack is mounted on the wall ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000435",
+      "image_file": "images/ADE20K_pan__ADE_val_00000435.jpg",
+      "captions": {
+        "panorama": "A two-story brick house with a dark gray roof stands under a blue sky with white clouds . The house features a dark wooden front door , five arched windows , and a white garage door . A concrete driveway leads to the garage, bordered by a green lawn and a landscaped bed with shrubs . A small, leafy tree is planted in the front yard.",
+        "sa2va_orig": "The image shows a large, two-story brick house with a window on the side. The house is situated in a lush green field. The sky is visible over the house.",
+        "sa2va_ft": "A two-story brick house with a dark gray roof stands under a blue sky with white clouds . The house has multiple windows, including arched windows on the upper and lower floors. A small tree is planted in the manicured green lawn in front of the house. A concrete driveway leads to the front door , which is flanked by two small bushes and a large window ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000467",
+      "image_file": "images/ADE20K_pan__ADE_val_00000467.jpg",
+      "captions": {
+        "panorama": "This eye-level view shows a compact, wood-trimmed kitchen with light wood cabinets and a brown speckled countertop . A white electric range and oven is positioned on the left, with a small wicker basket of groceries sitting on the counter beside it. Above the range , a white range hood is installed under the tan-colored wall . To the right of the range , a white microwave sits on the counter , adjacent to a silver kitchen sink with a silver faucet . The cabinets feature several open shelves, and a black dishwasher is partially visible on the far right.",
+        "sa2va_orig": "The image shows a kitchen with a microwave placed on the counter . There is a sink located in the cabinet . The cabinet is attached to the wall .",
+        "sa2va_ft": "This compact kitchen features light wood, wall-mounted cabinets and matching base cabinets , set against a light beige wall . A dark brown, laminated countertop runs along the length of the space, on which sits a white gas cooktop and black oven , with a small wicker basket of food items on top. To the right of the stovetop is a white microwave , and built-in black dishwasher is situated below the counter on the far right. An stainless steel double sink with a single chrome faucet is installed in the counter . A white, wall-mounted exhaust fan is positioned above the stovetop."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000509",
+      "image_file": "images/ADE20K_pan__ADE_val_00000509.jpg",
+      "captions": {
+        "panorama": "This elegant living room features tan-colored walls with ornate white trim, a white coffer ceiling with a decorative dark wood and cream leafy chandelier , and a polished hardwood floor . A large window with white plantation shutters on the left is framed by elegant trim. The seating area is arranged on a large, dark gray rug with a light-colored geometric border , and includes a large armchair and matching smaller armchair with a patterned fabric, accented with two dark cushions , all positioned around a rectangular wooden coffee table with a glass top . The focal point of the room is a white fireplace with a fire burning inside, situated between the armchair and a tall, built-in white wall shelf . The mantel is decorated with a large framed painting of a tiger and a small potted plant in a dark pot . The wall shelf is filled with books and another small potted plant in a dark pot . A small, circular recessed light is centered in the ceiling , and a dark wood door is visible on the far left.",
+        "sa2va_orig": "The image shows a living room with a chair placed on a wooden floor. A potted plant is positioned beside the chair. A rug is laid on the wooden floor, and a table is placed on the rug. A light is hanging from the ceiling , which is attached to the wall .",
+        "sa2va_ft": "This image shows a sophisticated living room with beige-colored walls and a light hardwood floor . The seating area is defined by a large, dark shag rug with a light-colored border , on which a long, wooden coffee table with a glass top is placed. The furniture set includes a matching armchair and a matching armchair , both upholstered in a high-backed, patterned fabric and accented with dark cushions. A large window fitted with white plantation shutters provides natural light for the room. The focal point of the room is a white fireplace with a fire lit inside. Above the fireplace , a large, framed painting of a tiger hangs on the wall . To the right of the fireplace , a set of white built-in shelves displays a decorative object and holds a large potted plant in a vase . On the adjacent wall , two small, framed pictures are hung side-by-side. The white ceiling features a decorative fan and two recessed lights ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000511",
+      "image_file": "images/ADE20K_pan__ADE_val_00000511.jpg",
+      "captions": {
+        "panorama": "This is a wide shot of a cozy living room featuring light beige walls and a red carpeted floor . A large, bright red sofa with two matching red cushions is the main piece of furniture. To the right, a large, white-framed window is flanked by two cream-colored curtains and is positioned above a white radiator . A small, silver television sits on a grey stand next to the wall . On the left wall , a wooden shelf is mounted above the sofa . A white door with glass panes is located next to the shelf . The room is illuminated by a ceiling light fixture with multiple bulbs, and the ceiling is white. In the foreground, the back of another red seat is visible.",
+        "sa2va_orig": "The image shows a living room with a red couch and a red chair. The ceiling is positioned over the couch and rug . A TV is placed on a shelf , which is also on the rug. The room features a red carpet and a red couch.",
+        "sa2va_ft": "This cosy living room is defined by its bold, matching color scheme. A vibrant red sofa , accented with four plush cushions , serves as the main seating. The sofa is placed on a bright red carpeted floor and is accompanied by a smaller, matching red armchair in the foreground. In the right corner, an older model, grey television sits on a tiered stand. The room's simple pale beige walls and white ceiling are brightened by a large, white-framed window , which is softened by two sheer cream-colored curtains adorned with a dark red ribbon. A white door with glass panes is visible next to a set of shelves holding various small items. A simple light fixture provides illumination from above."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000552",
+      "image_file": "images/ADE20K_pan__ADE_val_00000552.jpg",
+      "captions": {
+        "panorama": "A long, single-story motel building with a blue roof and wooden siding is visible, with a white car parked in the foreground on a paved lot . A large sign for \"TETON COURT\" is mounted on a pole above the building. In the background, a cluster of trees and a house with a red roof can be seen under a clear sky .",
+        "sa2va_orig": "The image shows car-1 and car-2 parked on the road . The sky is visible over a tree .",
+        "sa2va_ft": "A large building with a light blue roof and wooden log-style walls dominates the scene, with a large vertical sign that reads \"DELTA COURT\" mounted on its upper facade. A paved parking lot in front of the building has dark stains on it, and a white van is parked on the right. The area is surrounded by trees and other buildings in the distance, all under a pale blue sky ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000709",
+      "image_file": "images/ADE20K_pan__ADE_val_00000709.jpg",
+      "captions": {
+        "panorama": "In a children's playroom with a dark grey carpeted floor and a white tiled ceiling , a large colorful mural of a jungle scene with a river, a large tree, and animals covers the main wall . The muraled wall features a large window and a small wall shelf holding books . The room is furnished with a dark blue sofa along the left wall, a red and yellow wooden toy table with a small red and yellow chair next to it, and a large wooden train table with a red frame in the center. A black television is mounted on the muraled wall. A small colorful rug is partially visible on the floor, and a white rectangular lamp is attached to the ceiling.",
+        "sa2va_orig": "The image shows a children's playroom with a couch on the floor and a table with a teddy bear on it. The room features a window in the wall , which is painted with a jungle scene. A rug is also visible on the floor.",
+        "sa2va_ft": "In a children's playroom with a dark carpeted floor and a white ceiling , a large wall mural depicts a lush, green forest scene with a tree and a river . The wall is decorated with two white-framed windows and a television mounted above. A red and yellow play table with a small chair is placed next to a long grey sofa . In the foreground, a red and beige play train set is set up on a red table . Two colorful rugs are partially visible on the floor ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000918",
+      "image_file": "images/ADE20K_pan__ADE_val_00000918.jpg",
+      "captions": {
+        "panorama": "A powerful waterfall falls over dark, rugged cliffs , creating a wide, turbulent brown river that flows through a lush valley surrounded by dense green trees .",
+        "sa2va_orig": "The image depicts a river flowing through a rock . The river is surrounded by tree s.",
+        "sa2va_ft": "A powerful, brownish waterfall cascades over a series of dark, rocky ledges , creating a white, turbulent current. The water flows through a deep, natural gorge that is surrounded by lush green foliage ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00000991",
+      "image_file": "images/ADE20K_pan__ADE_val_00000991.jpg",
+      "captions": {
+        "panorama": "A tall skyscraper with a light-colored, ribbed facade rises into a clear blue sky , with a portion of another modern building visible on the right.",
+        "sa2va_orig": "The image shows building s in a city. The sky is visible over the building.",
+        "sa2va_ft": "A skycraper with a dark pyramid top and a long illuminated vertical strip rises into a clear deep blue sky , viewed from a low angle next to a large modern sculpture ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001001",
+      "image_file": "images/ADE20K_pan__ADE_val_00001001.jpg",
+      "captions": {
+        "panorama": "A tall, light-colored stone church tower with a pointed roof rises in the background against a pale, overcast sky . In the foreground, the crumbling stone walls and arched remnants of an old, ruined structure are visible. Several tall, bare trees are scattered throughout the scene.",
+        "sa2va_orig": "The image shows a tall church steeple with a building in front of it. The sky is visible over the building.",
+        "sa2va_ft": "A tall, stone tower with a pointed roof stands behind the low, crumbling walls of an old, ruined structure . The foreground is dominated by the large, arched doorway of the ruined structure , while bare, wintery trees are visible in the background against a pale, overcast sky ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001045",
+      "image_file": "images/ADE20K_pan__ADE_val_00001045.jpg",
+      "captions": {
+        "panorama": "This bright and sunny child's room is characterized by cheerful yellow walls and a matching vaulted ceiling . The ceiling is fitted with a dark wood fan and two recessed lighting . Sunlight streams in through a large central window and two flanking windows , all with white frames. The floor is covered by a light-colored carpet with a green and black plaid border. A wooden crib rail is visible on the left, and a small portion of a chair can be seen on the bottom left corner.",
+        "sa2va_orig": "The image shows a large, sunlit room with yellow walls and a window on the side of the wall . The room features a ceiling with a light , a rug on the wooden floor, and a fence .",
+        "sa2va_ft": "Sunlight streams into a child's playroom with cheerful yellow walls and a matching yellow ceiling , which is fitted with a dark wooden ceiling fan and two recessed lights . A white angled chair rail runs along the lower part of the walls. The light-colored wood floor is partially covered by a small, patterned rug . The back wall is dominated by a large, multi-paned window , directly below a smaller matching window , both offering a view of bare winter trees. Additional light is provided by a tall, narrow window on the left wall and a wide window on the right wall. A white wooden staircase railing is visible in the foreground, and a small, dark plaid basket sits on the floor ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001214",
+      "image_file": "images/ADE20K_pan__ADE_val_00001214.jpg",
+      "captions": {
+        "panorama": "A white bus with green and blue stripes is parked in front of a large bus shelter on a cracked asphalt road . To its left, a white and green bus is also parked, with a person visible inside. In the background, a person in dark clothing stands near a white and green bus . Further to the right, a yellow bus is partially visible, with a building and a light pole visible in the distance under a pale blue sky .",
+        "sa2va_orig": "a white bus with green and blue stripes is parked in front of two other buses . the bus in the middle of the other two buses is also visible.",
+        "sa2va_ft": "In a bus station , three large passenger buses are parked on a cracked asphalt lot in front of a large, grey-white canopy . The central bus is a white bus with green and blue stripes , with the number 1-1010 displayed on its front sign. To its left is a similar bus , and to its right is a bus with a faded yellow and green pattern . In the background, a person in dark clothing stands near a modern building , and a two-story residential building is visible under a hazy, light blue sky ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001316",
+      "image_file": "images/ADE20K_pan__ADE_val_00001316.jpg",
+      "captions": {
+        "panorama": "Sunlight streams through a row of three large, multi-paned windows on a plain white wall , casting bright patches and long shadows across the dark, shadowed floor . The windows are surmounted by a white ceiling . Below, a light wooden dining table is surrounded by four matching wooden chairs with high backs and turned legs.",
+        "sa2va_orig": "a wooden chair with a white cushion is placed in a room with a table. the chair on the right side of the table is part of a set of four chairs surrounding the table.",
+        "sa2va_ft": "In a room with light-colored walls and a light-colored floor , a wooden dining table is set with four wooden chairs . The entire arrangement is bathed in a warm, golden light coming from a long bank of three tall windows with white frames, which are letting the sunlight stream through and casting shadows across the floor ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001531",
+      "image_file": "images/ADE20K_pan__ADE_val_00001531.jpg",
+      "captions": {
+        "panorama": "This modern living room features white walls , a white ceiling , and a light-colored floor . A vibrant blue sofa is centered on the floor , surrounded by several colorful, round rugs in shades of pink, yellow, green, and blue. In front of the sofa , a rectangular coffee table with a glass top and metal legs holds a small vase of yellow flowers . To the left, a modern blue chair is placed near a large window next to which hangs a colorful striped curtain . A floor lamp stands between the chair and a small cabinet . On the right, a large blue painting hangs on the wall , and a television stands on a small cabinet . A contemporary pendant lamp hangs from the ceiling .",
+        "sa2va_orig": "A cozy living room with a blue couch on a white floor with a coffee table and a blue chair , surrounded by a colorful carpet and a blue painting on the wall, creates a fun and inviting atmosphere.",
+        "sa2va_ft": "This vibrant and modern living room is brought to life with a bold, unified color scheme. The off-white walls and light-colored floor provide a clean backdrop for the striking furniture and accessories. The centerpiece is a long, blue velvet sofa , which is complemented by a matching blue armchair in a similar style. A geometric pendant lamp hangs from the white ceiling above a rectangular coffee table in the center of the arrangement. A large, textured blue painting of a long, illuminated hallway adds a dramatic focal point to the wall . The room is further decorated with a floor lamp and a large window on the left. A collection of colorful, round rugs in shades of blue, pink, green, yellow, and gray are scattered across the floor, completing the energetic and cohesive look."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001658",
+      "image_file": "images/ADE20K_pan__ADE_val_00001658.jpg",
+      "captions": {
+        "panorama": "A sunlit balcony with a curved balustrade is in the foreground, with a white wall of a house partially visible. The balcony overlooks a blue sea and a distant shoreline of dark green trees under a clear blue sky .",
+        "sa2va_orig": "The image shows a house with a roof on it. The house is situated beside a tree . The sky is visible over the tree.",
+        "sa2va_ft": "A beautifully designed, ornate stone balcony railing with balusters and two large columns stands on a light-colored tiled floor . The balcony offers a stunning view of a vast blue lake and a distant line of dark green trees under a bright blue sky ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001725",
+      "image_file": "images/ADE20K_pan__ADE_val_00001725.jpg",
+      "captions": {
+        "panorama": "A dark gray counter with a decorative gold throw on it sits in the corner of a room with light beige walls and a tiled floor . On the counter , there are two small potted plants in two small brown pots . A red fire extinguisher is mounted on the wall to the left of the counter. A large, dark window is behind the counter, and a dark swivel chair is positioned in the room. The white ceiling has two rectangular light fixtures , and a door with a silver handle is visible on the right.",
+        "sa2va_orig": "The image shows a reception area with a chair placed on a rug . A potted plant is situated beside a wall . The ceiling is positioned over the rug.",
+        "sa2va_ft": "This image captures a view into a well-lit office reception area. The room has light beige walls and a light-colored tiled floor . In the center of the room, a large dark counter is positioned beneath two rectangular windows that provide natural light. On top of the counter , there are two small potted plants in two brown pots . Above the counter, two red fire extinguishers are mounted on the wall , and a decorative yellow and green scarf is draped over the left side of the counter. A comfortable black office chair is placed near the back of the counter . The white ceiling is fitted with two bright fluorescent light fixtures . The entrance to the room is framed by a light-colored doorway on the left and a light-colored door on the right."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001750",
+      "image_file": "images/ADE20K_pan__ADE_val_00001750.jpg",
+      "captions": {
+        "panorama": "In a bathroom with a white ceiling and a off-white wall , a woman with dark, curly hair and glasses, wearing a black, long-sleeved shirt stands and touches a wall of beige tiles with a decorative diamond pattern . A shower with a flexible chrome shower head is mounted on the wall . In the bottom right corner, a beige towel is draped over a rack.",
+        "sa2va_orig": "A woman in a black shirt is standing in a shower.",
+        "sa2va_ft": "A woman with glasses and dark, curly hair, wearing a long-sleeved black shirt stands in a shower alcove, her right arm extended as she touches the tan tiled wall . The shower area features a diamond pattern on the tiles and a chrome shower head and controls mounted on the wall . A light fixture is recessed into the white ceiling above. To the right, a light-colored towel hangs on a rack. A narrow glass door is visible on the left."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001848",
+      "image_file": "images/ADE20K_pan__ADE_val_00001848.jpg",
+      "captions": {
+        "panorama": "A person in a tan jacket walks away from the camera down a narrow, sloping stone-paved courtyard . The courtyard is flanked by a tall, light-brown stone building on the left and a reddish-brown building at the top of a set of stairs . A white van is parked in front of the reddish-brown building , and eight cars are parked in a row on the right. A person in dark pants and a person in light-colored pants are walking near the reddish-brown building . In the background, two large industrial cranes are visible against the cloudy sky .",
+        "sa2va_orig": "A woman in a tan jacket is walking down a cobblestone street .",
+        "sa2va_ft": "A woman in a tan jacket walks down a narrow, sloped stone-paved courtyard next to a tall, light-brown stone building with multiple windows, while another woman is visible further down the path. A cream-colored van is parked in a lower, open area with reddish-brown walls and a terracotta roof , where six cars are also parked. A zebra crossing is visible in the distance, and two people can be seen near the van . In the background, two large, industrial cranes are visible against the overcast sky ."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001924",
+      "image_file": "images/ADE20K_pan__ADE_val_00001924.jpg",
+      "captions": {
+        "panorama": "A long, white built-in cabinet with three drawers and cabinets topped with a nine decorative patterned and solid-colored cushions , respectively, sits against a light-colored wall above a light wooden floor , all illuminated by a large window behind them.",
+        "sa2va_orig": "The image shows a couch with a pillow on it. The couch is situated on a wooden floor.",
+        "sa2va_ft": "A long white built-in bench seat with three drawers and gold knobs is positioned against a light beige wall . The bench seat has a light-colored wood floor beneath it and is topped with a row of eight decorative cushions of various patterns and textures. The eight decorative cushions are arranged on top of the long white built-in bench seat with three drawers and gold knobs . The seat is set beneath two large windows that reveal an outside view."
+      }
+    },
+    {
+      "image_id": "ADE20K_pan__ADE_val_00001965",
+      "image_file": "images/ADE20K_pan__ADE_val_00001965.jpg",
+      "captions": {
+        "panorama": "In a bright and elegant living room with white walls and a white ceiling with three recessed lights , the light hardwood floor is arranged with a jute rug . A white built-in fireplace with a black insert serves as the focal point, with a round mirror and three decorative items above it. On either side of the fireplace are two matching built-in white shelving units . The seating area includes a long white sofa with two patterned cushions and a light wood daybed with a patterned cushion . In the center of the rug , two round, woven ottomans hold a small plant , and a dark basket sits on the right. Additional furniture includes a dark wooden basket on the left, a wicker basket on the right, and a tall floor lamp next to the sofa . A large window on the left side of the room offers a view of the outdoors.",
+        "sa2va_orig": "a living room with a fireplace and a couch, featuring a white couch with pink pillows .",
+        "sa2va_ft": "This elegantly appointed living room features high, white ceiling with four recessed lights , white walls , and a polished light hardwood floor . The room's focal point is a classic white fireplace with a decorative round mirror and a small golden sculpture above the mantel. The seating area includes a comfortable white sofa adorned with two white pillows and two patterned cushions , accompanied by a collection of four textured, round pouf ottomans . One of the ottomans holds a small vase with white flowers . A light-colored rug is placed on the floor in front of the sofa . On the left, a light wood daybed with a white cushion and a patterned cushion is positioned next to a wooden chair . A dark wooden box sits on the floor between the daybed and a large window that offers a view of the outdoors. The room also features built-in white L-shaped shelving unit with a vertical slatted door on either side of the fireplace . A tall floor lamp with a white shade stands next to the sofa , and a wicker basket is visible in the right corner of the image."
+      }
+    },
+    {
+      "image_id": "COCONut__000000001675",
+      "image_file": "images/COCONut__000000001675.jpg",
+      "captions": {
+        "panorama": "A long-haired black and white cat with striking yellow eyes rests peacefully in the nook above a silver laptop's keyboard , with a white wall visible in the background.",
+        "sa2va_orig": "A black and white cat is lying on a laptop . The laptop is placed on a table .",
+        "sa2va_ft": "A long-haired black and white cat lies down next to an older model, beige-colored laptop with a visible keyboard, on a white surface that is cluttered with various items including a piece of white paper , a green pen , and some white and black wires . The laptop is positioned in front of a plain white wall ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000017178",
+      "image_file": "images/COCONut__000000017178.jpg",
+      "captions": {
+        "panorama": "A dark gray car is parked on the right side of a paved road , which is lined on the left by a tall wooden fence and a strip of green grass and brown dirt . A group of four horses H stand in the middle of the road, while two other horses are visible further down the road near the fence . The entire scene is surrounded by lush green trees , with a bright sky visible in the background.",
+        "sa2va_orig": "a black horse standing in front of a brown horse on a road.",
+        "sa2va_ft": "On a paved country road , a group of four horses stands near a partially visible gray car . The two dark brown horses are facing the viewer, while a lighter brown horse and a 4th brown horse are visible further down the road. The scene is bordered by a tall wooden fence on one side and lush green trees on the other, with a small patch of sky visible in the background."
+      }
+    },
+    {
+      "image_id": "COCONut__000000024144",
+      "image_file": "images/COCONut__000000024144.jpg",
+      "captions": {
+        "panorama": "A large cheese pizza with red sauce and pepperoni sits deliciously in an open cardboard pizza box , which is placed on a dark-colored table .",
+        "sa2va_orig": "The image shows a pizza inside a cardboard box. The pizza is a cheese pizza with pepperoni.",
+        "sa2va_ft": "A freshly baked cheese pizza with evenly sliced pieces sits inside an open cardboard pizza box . The pizza has a golden crust and is topped with melted mozzarella cheese. Some oil stains are visible on the brown cardboard of the pizza box . A small part of a dark table surface is visible around the pizza box."
+      }
+    },
+    {
+      "image_id": "COCONut__000000025424",
+      "image_file": "images/COCONut__000000025424.jpg",
+      "captions": {
+        "panorama": "A man dressed in white sports attire is captured mid-swing, holding a tennis racket above his head on a grass tennis court . A yellow sports ball is visible in the air, seemingly just out of reach.",
+        "sa2va_orig": "A person is on a playing field, holding a tennis racket . The person is about to hit a sports ball , which is in the air.",
+        "sa2va_ft": "A male tennis player in white shirt and sweatband is captured mid-swing, pulling his shirt up to cool off on the grass tennis court with white lines . The blue and white tennis racket is blurred from its motion, hitting a yellow tennis ball in mid-air."
+      }
+    },
+    {
+      "image_id": "COCONut__000000037988",
+      "image_file": "images/COCONut__000000037988.jpg",
+      "captions": {
+        "panorama": "On a green and blue tennis court , a woman dressed in white top and black skirt is preparing to serve, holding a tennis racket in one hand and a yellow tennis ball in the other. In the background, a person in black pants is leaning on a blue wall , and two spectators are standing behind the wall .",
+        "sa2va_orig": "a woman in a white shirt and black skirt playing tennis .",
+        "sa2va_ft": "On a green and blue tennis court , a woman in a white top and black skirt prepares to serve, holding a tennis racket in one hand and a yellow tennis ball in the other. In the background, a blue wall with a dark blue mat is visible, and a black microphone stands on the court near a partially visible person ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000040757",
+      "image_file": "images/COCONut__000000040757.jpg",
+      "captions": {
+        "panorama": "In a warmly lit bedroom, a young, blonde-haired boy wearing a white tank top lies on a bed , smiling with his mouth open. His head rests on a pillow , and a blue blanket with a white daisy pattern is pulled up to his chest. The bed is covered with a blue bedsheet decorated with colorful train patterns. In the background, against a dark wall , a black television or monitor is mounted above the corner of the bed .",
+        "sa2va_orig": "A young child, referred to as ' person ', is lying on a bed . The bed is attached to a wall . The child is smiling and has a pacifier in their mouth.",
+        "sa2va_ft": "A young, blonde-haired child wearing a white tank top is fast asleep in a bed with light blue, car-patterned sheets , with a blue pillow featuring white flowers tucked behind them. A white, checkered pillow is positioned under their head, and a light blue pacifier is placed in their mouth. The bed is set against a plain, dark-colored wall , with a dark, framed object partially visible at the top left corner of the image."
+      }
+    },
+    {
+      "image_id": "COCONut__000000072852",
+      "image_file": "images/COCONut__000000072852.jpg",
+      "captions": {
+        "panorama": "A white bicycle is lying on its side on a bricked sidewalk next to a concrete building . A white sign with a green border is mounted on a pole above the bicycle . In the background, a woman in a black outfit and a woman in a purple top carrying a dark handbag are walking away from the viewer.",
+        "sa2va_orig": "Person-1 and person-2 are walking on the pavement . A bicycle is also on the pavement. The bicycle is leaning on a wall .",
+        "sa2va_ft": "On a dark brick pavement , a bicycle is lying on its side next to a large concrete pillar . Above, a white sign with a green pedestrian and the text \"Pedestrian Zone\" is mounted on a pole. In the background, two people are walking away from the camera, passing by a large glass window . The scene is framed by a dark ceiling and a concrete curb at the edge of the pavement."
+      }
+    },
+    {
+      "image_id": "COCONut__000000076261",
+      "image_file": "images/COCONut__000000076261.jpg",
+      "captions": {
+        "panorama": "The image shows two silhouetted frigate birds against a pale, hazy sky . Below them, a range of distant, blue-tinted mountains stretches across the horizon.",
+        "sa2va_orig": "Bird-1 is flying over the mountain . Bird-2 is also flying over the same mountain. The sky is visible over both bird-1 and bird-2.",
+        "sa2va_ft": "The image shows two long-billed birds flying over a hazy mountain range . The bird in the foreground is flying higher, closer to the hazy, light gray sky , while the bird behind it is flying lower."
+      }
+    },
+    {
+      "image_id": "COCONut__000000078823",
+      "image_file": "images/COCONut__000000078823.jpg",
+      "captions": {
+        "panorama": "A golden brown dog wearing a red bandana sits calmly in the bed of a dark brown vintage car with a California license plate . The parking lot is paved with dark asphalt in front of a large, grey metal wall with yellow pillars . To the left, a black car is parked, and to the right, the front of a tan car is visible. In the background, a leafy green plant in a brown pot adds a touch of greenery to the urban setting.",
+        "sa2va_orig": "A dog is standing on the back of a car . The car is parked on the road .",
+        "sa2va_ft": "In a paved parking lot in front of a corrugated metal wall , a long-haired dog wearing a red bandana sits on the rear deck of a black convertible car with a California license plate . To the left, the back of a black sedan is visible, and to the right, the partially visible, reddish car can be seen. In the background, a potted plant sits on the ground, and a motorcycle is partially visible."
+      }
+    },
+    {
+      "image_id": "COCONut__000000082846",
+      "image_file": "images/COCONut__000000082846.jpg",
+      "captions": {
+        "panorama": "A vintage-style, open-air tourist train car is parked on a paved road . The red vehicle is covered by a cream-colored roof and decorated with multiple advertising banners . In the background, a large brick building and a white garage door are visible, along with a grassy hill and leafy green trees . A red stop sign is also partially visible on the left side of the image.",
+        "sa2va_orig": "A red bus is driving on the road . The bus is located in front of a house . The sky is visible over the bus, tree , and house.",
+        "sa2va_ft": "A vintage red and white trolley bus is parked on a paved road in front of a large brick building . The area is landscaped with a grassy hill and a concrete sidewalk . A wooden utility box is visible on the right side of the road . The scene is surrounded by leafy green trees under a partly cloudy sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000084752",
+      "image_file": "images/COCONut__000000084752.jpg",
+      "captions": {
+        "panorama": "A large, silver and red fighter jet with \"USAF\" written on its side is mounted on four tall, gray concrete pedestals . The scene is set in a grassy field with a paved road in the foreground, all under a pale, overcast sky . In the background, a long, single-story brick building is visible, with a white semi-trailer truck and three cars parked in front of it. Further in the distance, a small building and a cluster of mountains can be seen.",
+        "sa2va_orig": "The image features a car and a truck parked on a road . There is a house situated beside the road. Above the road, there is a sky .",
+        "sa2va_ft": "A silver and red USAF jet airplane is suspended in an outdoor display, seemingly floating above four tall concrete supports . The scene is set in a grassy area in front of a long, low building with a sloped roof . A paved road runs alongside the building , where a row of parked cars can be seen. In the distance, a tree and a distant mountain range are visible under a hazy, overcast sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000085823",
+      "image_file": "images/COCONut__000000085823.jpg",
+      "captions": {
+        "panorama": "The image shows three zebras stand on a grassy field , with the zebra on the right grazing with its head lowered.",
+        "sa2va_orig": "a zebra with its head down eating grass is standing next to another zebra. the zebra is standing behind the other zebra .",
+        "sa2va_ft": "The image shows three zebras grazing on a grassy field . A zebra on the right is facing the viewer directly as it eats. Beside it, a second zebra is visible from the side as it bends its head down to the grass. On the left, a partially visible zebra is seen with its body angled away from the camera. All the zebras are surrounded by green grass ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000087875",
+      "image_file": "images/COCONut__000000087875.jpg",
+      "captions": {
+        "panorama": "A white and dark blue fire hydrant stands in a patch of green grass and white clover , partially obscured by the vibrant green leaves of a nearby bush. In the background, a line of dark green trees and a metal chain-link fence are visible under a bright, overcast sky .",
+        "sa2va_orig": "The image features a fire hydrant situated on the grass . This fire hydrant is positioned next to a tree . The tree is also located on the grass.",
+        "sa2va_ft": "A white and blue fire hydrant with black top and \"Kennedy\" engraved on its body is positioned in a grassy field with white flowers , partially obscured by the vibrant green leaves of a tree on the right. In the background, a fence and other green trees are visible under a light blue sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000095155",
+      "image_file": "images/COCONut__000000095155.jpg",
+      "captions": {
+        "panorama": "A composite image displays four separate frames of a snowboarder in a red jacket and brown pants on a snowy slope . The frames capture the snowboarder in various dynamic poses: leaning back, carving a turn, standing upright, and tucking for a jump. The snowboarder is riding a green snowboard as they navigate the terrain.",
+        "sa2va_orig": "a snowboarder in a red jacket and brown pants is snowboarding down a snowy hill .",
+        "sa2va_ft": "Captured in a dynamic composite image, a snowboarder, seen from several angles , expertly carves down a vast, sun-drenched, white snow slope . The progression of the run is depicted in four distinct frames, showing the snowboarder in a red jacket and brown pants leaning into a turn on their green snowboard . The composite effect creates a sense of speed and movement as the snowboarder makes their way down the mountain."
+      }
+    },
+    {
+      "image_id": "COCONut__000000100428",
+      "image_file": "images/COCONut__000000100428.jpg",
+      "captions": {
+        "panorama": "In a moment of intense frustration, a man in a white dress shirt stands in front of a dark wooden-framed mirror . He is holding a dark tie and appears to be choking a younger reflection of himself , who is also wearing a white shirt and an open mouth in a expression of anguish. The scene is set against a plain, dark wall , adding to the dramatic and somewhat surreal atmosphere of the image.",
+        "sa2va_orig": "a man in a white shirt and tie pulling on his tie . the reflection of a man in a white shirt and tie pulling on his tie .",
+        "sa2va_ft": "The image shows a man in a white shirt pulling a dark tie against his neck, with his mouth wide open in an expression of shock or rage. His reflection is visible in a tall, ornate framed mirror to his left, where it appears as if the reflection is also pulling the tie towards its mirror self . The background consists of plain, dark-colored walls ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000102805",
+      "image_file": "images/COCONut__000000102805.jpg",
+      "captions": {
+        "panorama": "A man wearing a wide-brimmed sun hat, sunglasses, and a t-shirt stands in a paved parking lot , holding a yellow frisbee in his right hand. In the background, a dark blue lake is visible, with a distant shoreline and green trees . Three cars , a white truck , and a white boat are parked near the water. A tall street light stands near the trees . In the foreground, a trash can is partially visible. The scene is set under a bright blue sky with sparse clouds.",
+        "sa2va_orig": "A man, referred to as ' person ', is standing on a road , holding a frisbee . He is positioned in front of a car . The road is attached to a pavement .",
+        "sa2va_ft": "A man with a beard, wearing a wide-brimmed sun hat and sunglasses, holds a frisbee in a paved parking lot . In the background, a black car , a white SUV , and a two white vans are parked near the edge of a body of water . A lone tree stands on the shore, and a tall streetlight is visible nearby. Across the water , a distant, tree-covered mountain range is visible under a bright blue sky . A small patch of green grass is visible on the left, and the edge of a trash can is visible in the bottom right corner."
+      }
+    },
+    {
+      "image_id": "COCONut__000000145781",
+      "image_file": "images/COCONut__000000145781.jpg",
+      "captions": {
+        "panorama": "A dark brindle dog with expressive brown eyes lies on a light-colored carpet carpeted floor, playfully sniffing a Guinness bottle . A clear glass cup is also visible on the carpet beside the dog . In the background, a light green wall is partially visible.",
+        "sa2va_orig": "A dog is lying on a rug . The dog is biting a bottle .",
+        "sa2va_ft": "A brown dog with dark muzzle lies on a beige carpet , resting its chin on a Guinness Draught Stout bottle . A clear glass and a green and orange toy are also on the carpet to the left of the dog . A light wall is visible in the background."
+      }
+    },
+    {
+      "image_id": "COCONut__000000148707",
+      "image_file": "images/COCONut__000000148707.jpg",
+      "captions": {
+        "panorama": "A close-up shot captures the vibrant details of a orange tree , showcasing its lush green leaves . Adding a splash of color, two ripe oranges are nestled among the foliage. Through the dense leaves, a small patch of the bright sky is visible in the background.",
+        "sa2va_orig": "the orange that is in the middle of the tree is visible. the orange that is on the left side of the tree is also present.",
+        "sa2va_ft": "The image shows a close-up view of the foliage of a tree, with two orange fruits ripening amidst the leaves. The orange in the foreground is more prominent, while the orange behind it is slightly obscured by the dense, green leaves . Through the canopy, glimpses of a bright, overcast sky are visible."
+      }
+    },
+    {
+      "image_id": "COCONut__000000170099",
+      "image_file": "images/COCONut__000000170099.jpg",
+      "captions": {
+        "panorama": "A man in a light blue shirt and a red tie gestures as he speaks in front of a dark green curtain . To his right, a large, framed black-and-white photo depicts a brick building with a dark fence in front of it. The couch is decorated with four orange-colored cushions and two cream-colored cushions .",
+        "sa2va_orig": "A man, referred to as ' person ', is standing in front of a couch . The couch is positioned in front of a curtain . The man is wearing a red tie.",
+        "sa2va_ft": "A man in a light blue shirt and a red tie gestures as he speaks in front of a green curtain . Behind him, to the right, is a plush orange couch decorated with orange and white decorative cushions . A large black-and-white photograph of a building with a fence hangs on the curtain to the right of the man ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000172977",
+      "image_file": "images/COCONut__000000172977.jpg",
+      "captions": {
+        "panorama": "A young zebra with a black and white striped pattern stands on a patch of dirt and grass inside an enclosure. The zebra is looking directly at the camera with its mouth slightly open. The enclosure is enclosed by a sturdy wooden fence . In the background, a field of green grass and a line of dense green trees are visible.",
+        "sa2va_orig": "A zebra is standing on dirt in a fenced area. The zebra is positioned in front of a tree .",
+        "sa2va_ft": "A zebra with a white underbelly and spiky black-and-white mane stands on brown dirt ground in an enclosure, looking to its left. The ground is bordered by a patch of green grass and a wire fence . In the background, a thick line of green trees is visible."
+      }
+    },
+    {
+      "image_id": "COCONut__000000176901",
+      "image_file": "images/COCONut__000000176901.jpg",
+      "captions": {
+        "panorama": "On a snowy mountainside , a skier in a red jacket is standing with their skis , looking towards a person in a blue jacket and red hat who is sitting in the snow with their ski poles . In the background, another skier in a dark jacket is also visible, and the area is surrounded by snow-covered trees .",
+        "sa2va_orig": "a person in a red jacket and black pants skiing on a snowy slope. a child in a blue jacket and red hat is sitting in the snow .",
+        "sa2va_ft": "On a snowy mountainside surrounded by snow-covered pine trees , a person in a blue and gray ski suit sits in the deep powder, wearing their skis and holding the poles. A person in a red jacket and a person wearing a gray jacket are standing on their skis and snowboard respectively, while leaning on their poles."
+      }
+    },
+    {
+      "image_id": "COCONut__000000209972",
+      "image_file": "images/COCONut__000000209972.jpg",
+      "captions": {
+        "panorama": "A small sailboat is resting on a wet sandy beach near the waterline, with the calm sea and a hazy sky in the background.",
+        "sa2va_orig": "A boat is parked on the sand at the beach. The sky is visible over the boat, the sand, and the sea .",
+        "sa2va_ft": "On a vast and seemingly deserted sandy beach , a small, white sailboat has been left high and dry, its mast reaching up into the hazy sky . The boat is positioned right at the waterline, where the calm sea meets the shore with gentle, white-capped waves."
+      }
+    },
+    {
+      "image_id": "COCONut__000000244592",
+      "image_file": "images/COCONut__000000244592.jpg",
+      "captions": {
+        "panorama": "The image displays a wire mesh fence in the foreground, behind which three zebras stand on a dirt ground . One zebra is positioned prominently in the right side of the image, while the head of a second zebra and the rear of a third zebra are visible near the center. The enclosure contains a large, shaded rock formation in the foreground and a smaller, raised dirt mound behind the main rock . The scene is set against a backdrop of dense green trees and a tall tree trunk .",
+        "sa2va_orig": "a zebra standing behind another zebra . a zebra standing in front of another zebra .",
+        "sa2va_ft": "In a sun-dappled enclosure, a large zebra facing right stands with its head close to a second zebra facing left . A zebra facing downward is positioned behind them. The zebras are standing on a patch of dirt and rocky ground in front of a wire fence . The background is filled with the lush green foliage of trees and a small sliver of blue sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000253819",
+      "image_file": "images/COCONut__000000253819.jpg",
+      "captions": {
+        "panorama": "A person wearing a black hoodie and gray jeans is performing a jump on a black skateboard on a curved road . Their arms are spread wide for balance, and they are looking down at the skateboard . Patches of snow line the edge of the road . In the background, a low, hedges is topped by bare trees , a house , and the sky .",
+        "sa2va_orig": "A person is seen playing with a skateboard . The skateboard is on the pavement . The sky is visible over a tree .",
+        "sa2va_ft": "A person wearing a black hoodie and a beanie is captured mid-air with arms outstretched after launching off a black skateboard on a wet asphalt road . Patches of snow are visible on the road and on the ground , with a dense, snow-dusted hedge and bare trees in the background under a bright sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000263594",
+      "image_file": "images/COCONut__000000263594.jpg",
+      "captions": {
+        "panorama": "In a paved parking lot , a white egret stands on the ground behind the front tire of a long, light-colored sedan . The parking lot is filled with several other cars , including a dark-colored SUV parked in the distance. In the background, a low, tan building is visible, fronted by a short retaining wall and a dark fence . A large tree provides shade to the right, and a tall street light pole stands nearby. The sky is a clear, bright blue.",
+        "sa2va_orig": "A white car is parked in a handicapped parking space .",
+        "sa2va_ft": "A white seagull walks on the dark gray asphalt road in a parking lot. A long white sedan is parked in a handicapped parking spot marked with a blue curb and a sign . To the left of the white car , there is a partially visible blue car , a white SUV , a red car , and another white car . To the right of the white car , there is a partially visible tan car , a dark blue car , and a partially visible gray car . In the background, there is a tan building , some leafy green trees , and a gray pole . The sky is clear blue."
+      }
+    },
+    {
+      "image_id": "COCONut__000000271457",
+      "image_file": "images/COCONut__000000271457.jpg",
+      "captions": {
+        "panorama": "A wooden park bench sits in the foreground, partially obscured by tall, dry brownish grass that lines the edge of a calm blue river . In the distance, a dark-colored bridge spans the width of the river, which is surrounded by a dense line of bare trees on the far shore. A sliver of pale sky is visible above the trees.",
+        "sa2va_orig": "The image features a bench located on the grass . This bench is situated near a body of water, providing a serene view of the lake.",
+        "sa2va_ft": "A empty wooden bench sits in a field of dry, brownish-gold grass , looking out over a wide river . On the far side of the river , a long bridge spans the water, with a dense line of bare trees extending into the distance under a bright, overcast sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000292155",
+      "image_file": "images/COCONut__000000292155.jpg",
+      "captions": {
+        "panorama": "The image shows a person holding a large, colorful umbrella with striped patterns of red, yellow, green, and blue open against a clear blue sky . Some green palm leaves are visible in the background.",
+        "sa2va_orig": "The image features a person standing under a large, colorful umbrella . The umbrella is open and positioned over the person. The sky is visible above the person, umbrella, and a tree .",
+        "sa2va_ft": "A large, colorful umbrella with a pattern of wide, multicolored stripes is open and positioned in the foreground against a clear blue sky . Sunlight shines through the center of the umbrella , creating a bright glare. To the right of the umbrella , the fronds of a palm tree are visible. At the bottom right corner, the top of a person's head can be seen."
+      }
+    },
+    {
+      "image_id": "COCONut__000000300913",
+      "image_file": "images/COCONut__000000300913.jpg",
+      "captions": {
+        "panorama": "A white and gray cat with striking green eyes lies comfortably on a green couch , resting its chin on the fabric. The cat is nestled against a bright yellow pillow . The background of the cozy scene reveals a reddish-brown leather chair and a green chair , with a patterned rug visible on the floor.",
+        "sa2va_orig": "A white and gray cat is lying on a couch . The couch is placed on a rug .",
+        "sa2va_ft": "A white and gray cat with striking green eyes rests comfortably on a couch with green and yellow cushions , looking directly at the camera with a calm and curious expression."
+      }
+    },
+    {
+      "image_id": "COCONut__000000301867",
+      "image_file": "images/COCONut__000000301867.jpg",
+      "captions": {
+        "panorama": "Three young women are captured in a moment of laughter and fun while out on what appears to be a sunny day. They are standing on a paved surface in front of a large, reddish-brown stone wall . The woman on the left is a young woman with glasses and a colorful floral skirt , carrying a small, light-colored tote bag and a pink and black backpack . The center of the image is filled with a woman in a green dress , holding a white umbrella and a small black handbag . On the right, a young woman in a yellow dress leans in, laughing, and carries a large, blue patterned tote bag over her shoulder. The entire scene is set against a ornate, reddish-brown stone railing , with a decorative fence and a yellow and green wall in the background.",
+        "sa2va_orig": "a woman in a yellow dress holding a blue bag is standing with a woman in a green dress holding an umbrella . a woman in a white shirt and blue skirt is also present .",
+        "sa2va_ft": "Three young women are enjoying a sunny day out together. They are sharing a large white umbrella for shade as they walk. They are all dressed in casual, colorful skirts and dresses, perfect for a day out. A woman in a yellow dress on the right is carrying a dark blue handbag . The woman in the middle, wearing a green dress , laughs joyfully. The woman on the left, wearing a white t-shirt with a large sunflower graphic and a colorful floral miniskirt , is also carrying a small, light brown backpack . They are walking on what appears to be a stone-paved area in front of a large, reddish-brown stone wall . The wall is decorated with two brightly colored posters and a small, dark railing . A dark-colored, leafy plant is growing out of a hole in the wall. The scene is set on a sunny day, with the bright sky visible in the upper left corner."
+      }
+    },
+    {
+      "image_id": "COCONut__000000325527",
+      "image_file": "images/COCONut__000000325527.jpg",
+      "captions": {
+        "panorama": "A small, brown teddy bear sits inside an open cardboard box , looking towards the right. The box is placed on a surface against a light-colored wall and next to a dark curtain .",
+        "sa2va_orig": "A teddy bear is sitting on a cardboard . The cardboard is placed on a table .",
+        "sa2va_ft": "In a low-angle, medium shot, a small, plush teddy bear sits inside a cardboard box that has a piece of paper or fabric draped over its top. The box rests on a floor in a room with a white wall on the left. A brown curtain hangs on the right, and a long shadow is cast across the wall from an unseen light source."
+      }
+    },
+    {
+      "image_id": "COCONut__000000328337",
+      "image_file": "images/COCONut__000000328337.jpg",
+      "captions": {
+        "panorama": "A young boy in a red shirt and dark shorts with white stripes is smiling and holding a white frisbee behind his back while standing in front of a wooden fence .",
+        "sa2va_orig": "A young boy, referred to as ' person ', is seen in the image. He is holding a frisbee . The boy is standing in front of a wooden wall.",
+        "sa2va_ft": "A young boy with dark hair, wearing a red long-sleeved shirt and dark shorts , is smiling as he throws a white frisbee . Behind him is a wooden fence with vertical slats ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000348488",
+      "image_file": "images/COCONut__000000348488.jpg",
+      "captions": {
+        "panorama": "The image shows a large, ancient-style vase with a wide, flared rim, resting against a plain, dark background . The body of the vase is decorated with a black-figure painting that depicts a dynamic scene. On the left, a man with long, dark hair , wearing a patterned chiton, is shown in profile, holding the reins of a four-horse team . The horses are depicted in mid-stride, pulling a large, round-bottomed vessel . The horses are adorned with elaborate gear, including bit and bridle, rendered in the characteristic black-figure style.",
+        "sa2va_orig": "The image features a horse painted on a vase . The vase is brown in color and has a depiction of a man riding the horse.",
+        "sa2va_ft": "The image shows an ancient ceramic vase with a procession of four black horses drawn by a man in a white tunic . The scene is painted in black figures on the vase's orange background. The vase sits on a dark surface against a reddish wall ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000357060",
+      "image_file": "images/COCONut__000000357060.jpg",
+      "captions": {
+        "panorama": "A small shorebird with long, thin legs is captured in a moment of foraging, dipping its beak into the shallow water of a calm sea .",
+        "sa2va_orig": "A bird is standing on the sea . The bird is also walking on the sea.",
+        "sa2va_ft": "A small bird with black and white feathers stands at the water's edge in the shallow water , its reflection visible on the wet surface."
+      }
+    },
+    {
+      "image_id": "COCONut__000000363875",
+      "image_file": "images/COCONut__000000363875.jpg",
+      "captions": {
+        "panorama": "A man wearing a helmet and a light blue shirt is riding a white and black scooter across a crosswalk . The scooter is loaded with a large number of cardboard boxes , which are stacked on both the front and back of the scooter . In the background, the back of a white truck with a blue section is visible.",
+        "sa2va_orig": "An Asian man is riding a scooter with cardboard boxes on the back.",
+        "sa2va_ft": "A man wearing a helmet is riding a silver motorcycle across a crosswalk . The motorcycle is loaded with a large number of cardboard boxes . In the background, there is a large white and blue truck parked on the road ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000365095",
+      "image_file": "images/COCONut__000000365095.jpg",
+      "captions": {
+        "panorama": "The image shows a soccer player seen from behind is dribbling a soccer ball across a grassy field . The player is wearing a jersey with the name \"SOIGOD\" and number \"8\" on the back, along with shorts, socks, and cleats.",
+        "sa2va_orig": "A person is seen on a playing field. The person is kicking a sports ball .",
+        "sa2va_ft": "A soccer player wearing a jersey with the name \"SOIGOD\" and the number 8 on the back is dribbling a white and black soccer ball on a dark, textured playing field ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000377575",
+      "image_file": "images/COCONut__000000377575.jpg",
+      "captions": {
+        "panorama": "A dark-colored, curly-haired dog wearing a red collar sits on a light gray concrete sidewalk next to a weathered, white fire hydrant , looking directly at the camera.",
+        "sa2va_orig": "A black dog is standing on the pavement . The dog is positioned beside a fire hydrant .",
+        "sa2va_ft": "A long-haired, brown poodle with a bushy tail sits attentively on a sunlit concrete sidewalk , positioned right beside a silver and wooden fire hydrant ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000398237",
+      "image_file": "images/COCONut__000000398237.jpg",
+      "captions": {
+        "panorama": "In a grassy field , a young child with blonde hair wearing a colorful striped shirt and blue jeans stands holding a red and black kite . In the background, a blue and white striped fish-shaped kite , a yellow fish-shaped kite , and another dark blue kite are visible.",
+        "sa2va_orig": "A person is standing on the grass . The person is holding a kite .",
+        "sa2va_ft": "A young child with blond hair, wearing a striped shirt and jeans, stands on dry, brown grass , looking up at a dark blue, elongated kite . In the foreground, a pink diamond-shaped kite is visible. In the background, a zebra-patterned fish-shaped kite and a yellow fish-shaped kite are also flying, tethered to the child by long strings."
+      }
+    },
+    {
+      "image_id": "COCONut__000000413395",
+      "image_file": "images/COCONut__000000413395.jpg",
+      "captions": {
+        "panorama": "A man with glasses and a goatee, wearing a white t-shirt and blue jeans sits on a striped sofa with a light-colored wall behind him. He holds a wine glass in his right hand and has a black and white cat and a brown tabby cat resting on his lap. The black cat looks towards the camera while the brown cat sleeps with its eyes shut. In the foreground, the leg of another person wearing pink pants is visible.",
+        "sa2va_orig": "a man with glasses and a beard holding a wine glass is sitting on a couch with two cats. the black and white cat is sitting on the man's lap .",
+        "sa2va_ft": "A man with glasses and a beard, wearing a white t-shirt, sits on a striped couch , holding a wine glass in his right hand. A black and white cat lies across his lap, while a brown and black striped cat rests beside him. The setting is indoors, with a black wall and a light-colored wall in the background. Another person wearing pink pants is partially visible in the foreground, sitting in a chair with a brown seat ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000426372",
+      "image_file": "images/COCONut__000000426372.jpg",
+      "captions": {
+        "panorama": "In a large industrial hangar with a wooden paneled wall , a vintage white flatbed truck is parked on the smooth floor . The truck's bed is covered by a large, white, hard-shell carrier, which is propped open to reveal a classic red sports car on the truck . To the left, a vintage beige car and a white scooter are also parked, while the industrial wall of the hangar features large glass windows.",
+        "sa2va_orig": "The image shows a car on a truck . The truck is parked on a road .",
+        "sa2va_ft": "In a large, open hangar with a concrete floor and wooden walls , a vintage white flatbed truck is parked, carrying a classic red sports car . The truck is positioned in front of a large industrial door and a wall of windows . To the left, a tan-colored vintage car and a white vintage Vespa scooter are partially visible."
+      }
+    },
+    {
+      "image_id": "COCONut__000000451714",
+      "image_file": "images/COCONut__000000451714.jpg",
+      "captions": {
+        "panorama": "A person in a red ski suit, black gloves, a grey beanie, sunglasses, and a black backpack is standing on red skis on a wide snowy slope . In the background, another person in a blue ski suit is skiing, and a chairlift can be seen ascending the mountain. The mountain in the distance has some dark green trees scattered on its lower slopes.",
+        "sa2va_orig": "a man in a red and white ski suit is standing on a snowy slope. he is wearing a red and white ski suit and is on skis.",
+        "sa2va_ft": "A person dressed in a red snowsuit with a beanie and sunglasses stands on white snow , holding ski poles and wearing a backpack , with red skis at their feet, while another person on skis is visible further downhill, all against a backdrop of a tree and mountains with a ski lift in the distance."
+      }
+    },
+    {
+      "image_id": "COCONut__000000455085",
+      "image_file": "images/COCONut__000000455085.jpg",
+      "captions": {
+        "panorama": "A white and red bus with the number 7125 is stopped on a city street at twilight. The bus has its red and yellow lights illuminated. Behind it, a second bus and a third bus are visible further down the street . A sidewalk pavement runs alongside the street , and a building is visible in the background under a blue sky .",
+        "sa2va_orig": "a white bus with the number 7125 on the side is parked on the side of the road.",
+        "sa2va_ft": "A white and red bus with the number 7125 is parked on a dark asphalt road next to a pavement curb . The bus's rear lights are illuminated in red and yellow. In the background, three other similar buses are lined up behind the main bus , all under a dark blue evening sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000459634",
+      "image_file": "images/COCONut__000000459634.jpg",
+      "captions": {
+        "panorama": "A black soft-top motorcycle with a tall antenna and a black bag is riding on a two-lane highway , with a large, rocky mountain covered in green trees and a green grassy field visible on the right, all under a clear blue sky , and a person on a distant motorcycle can be seen further down the road.",
+        "sa2va_orig": "a motorcycle with a sidecar on the road .",
+        "sa2va_ft": "A black leather backpack rests in the soft black leather seat of a black classic car with a chrome rack , as it drives on a two-lane highway . The asphalt road is marked with a yellow dividing line and white edge lines. In the distance, two motorcycles are visible, with two people riding them. The landscape is a scenic mountain pass, with a grassy shoulder and green trees . In the background, a large green mountain rises steeply, its rocky top partially covered by trees . The entire scene is set under a clear, deep blue sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000476514",
+      "image_file": "images/COCONut__000000476514.jpg",
+      "captions": {
+        "panorama": "A smiling groom with long red hair, wearing a dark suit, a white shirt, and a red tie stands beside a bride with short red hair, wearing a white lace wedding dress and a small tiara . The bride is holding a white lace wedding dress up in the air with one arm while holding a white bouquet of flowers in her other hand. A white umbrella is positioned over the bride , and a small white handbag is draped over the groom 's shoulder. They are standing on a lush green lawn in front of a dense green hedge .",
+        "sa2va_orig": "a woman in a white dress holding an umbrella . a man with red hair and a red tie .",
+        "sa2va_ft": "A woman in a white lace wedding dress with her back arched, holding a white parasol above her head with both hands while holding a white handbag in her right hand, standing in a grassy area with green trees in the background, and a man in a black suit with a red tie and a red rose on his lapel stands beside her, smiling."
+      }
+    },
+    {
+      "image_id": "COCONut__000000492284",
+      "image_file": "images/COCONut__000000492284.jpg",
+      "captions": {
+        "panorama": "A person with a green backpack stands on a grassy field and looks down at a black cat that is walking along the top of a dry stone wall , which is next to a large pile of stones .",
+        "sa2va_orig": "A person is standing on the grass , holding a backpack . A cat is also present, standing on a rock . The rock is located beside the grass.",
+        "sa2va_ft": "On a green grassy hillside , a person with a dark jacket and a green backpack stands next to a large rock wall . A dark-colored cat is climbing on the wall . In the background, there is a leafless tree and a small hut made of stone near a wooden fence . The sea and the sky can be seen in the distance."
+      }
+    },
+    {
+      "image_id": "COCONut__000000509403",
+      "image_file": "images/COCONut__000000509403.jpg",
+      "captions": {
+        "panorama": "In a large, green grassy yard , a man wearing a blue t-shirt and reddish-pink shorts stands with his back to the camera, seemingly playing a game with a small child in a white and gray shirt and khaki shorts holding a red frisbee . Another small child in a gray tank top and blue shorts stands nearby, while a white dog with brown patches stands on the grass looking up, possibly at the frisbee. In the background, a row of lush green trees lines the yard.",
+        "sa2va_orig": "a man in a blue shirt and red shorts playing frisbee with his two children .",
+        "sa2va_ft": "In a large, grassy backyard , a man in a blue shirt and pink shorts stands with his back to the camera, while a white dog with black patches jumps nearby. On the left, a young boy holds a frisbee , and another boy stands further back. The yard is bordered by a strip of dense greenery and trees ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000512194",
+      "image_file": "images/COCONut__000000512194.jpg",
+      "captions": {
+        "panorama": "A white ceramic vase with a black curved handle and a painted design sits on a windowsill in front of a window with horizontal blinds . The vase holds a bouquet of fresh flowers , including bright yellow and orange blossoms and green foliage. The background is a vibrant blur of sunlit yellow and green, suggesting a garden or a sunny day outside.",
+        "sa2va_orig": "A potted plant is situated in a vase . The vase is placed on a table .",
+        "sa2va_ft": "A white ceramic vase with a painted scene sits on a surface, filled with a colorful bouquet of flowers , including orange and yellow blossoms and some purple and pink accents. The vase is placed in front of a window with vertical blinds, through which bright sunlight filters, creating a warm and cheerful bokeh effect in the background."
+      }
+    },
+    {
+      "image_id": "COCONut__000000512836",
+      "image_file": "images/COCONut__000000512836.jpg",
+      "captions": {
+        "panorama": "In a snowy city scene, a person wearing a light-colored winter coat and boots stands under a bright red umbrella , with a black and tan dog on a leash looking at the snow-covered ground . In the background, another person dressed in a dark gray winter coat and a gray hat walks by, carrying a dark handbag . The stone building behind them is dusted with fresh snow on its steps and pillars.",
+        "sa2va_orig": "a woman in a tan coat holding a red umbrella is standing in the snow. she is accompanied by a black dog with a white chest .",
+        "sa2va_ft": "In a snowy, urban setting, a person wearing a light-colored coat and dark boots holds a large, bright red umbrella against the falling snow. They stand amidst a deep drift of snow that covers the dark ground , where two dogs are playing. In the background, another person, dressed in a green jacket and a dark hat , is partially visible, also huddled against the weather. The scene is set in front of a stone building , with a snow-dusted pillar and a dark doorway adding to the wintery atmosphere."
+      }
+    },
+    {
+      "image_id": "COCONut__000000537827",
+      "image_file": "images/COCONut__000000537827.jpg",
+      "captions": {
+        "panorama": "On a baseball field , two baseball players are standing near the white boundary line . The player on the left, wearing a jersey with the number 7, , is leaning forward, while the player on the right, wearing a jersey with the number 47, , stands upright. Both players are wearing matching dark blue and yellow baseball caps and white pants. They are also both wearing baseball gloves, with the player on the left wearing a brown leather glove and the player on the right wearing a black leather glove . The field is enclosed by a tall chain-link fence in the background.",
+        "sa2va_orig": "Person-1 is standing on the grass , wearing a baseball glove . Person-2 is also standing on the grass, holding a sports ball . A fence is located beside the grass.",
+        "sa2va_ft": "On a lush green baseball field , two players are standing near the chain-link fence . The player on the left, wearing a jersey with the number 7, is seen from behind, while the player on the right, wearing a jersey with the number 47, is also seen from behind. The player on the right is wearing a brown leather glove on their left hand."
+      }
+    },
+    {
+      "image_id": "COCONut__000000549055",
+      "image_file": "images/COCONut__000000549055.jpg",
+      "captions": {
+        "panorama": "A surfer is captured in a dynamic wipeout, falling into the sea as a large, frothy wave engulfs them. The surfer is holding onto a white surfboard with black and blue graphics as they are submerged in the water. The ocean's surface is a mix of deep blue water and the white spray of the wave. The scene is set against a clear, bright sky , creating a classic action shot of surfing.",
+        "sa2va_orig": "A man is surfing on a white surfboard .",
+        "sa2va_ft": "A surfer in dark patterned board shorts is losing their balance and falling into the sea while holding a white surfboard with black and red graphics , as a large, frothy wave engulfs them, all under a bright, hazy sky ."
+      }
+    },
+    {
+      "image_id": "COCONut__000000568690",
+      "image_file": "images/COCONut__000000568690.jpg",
+      "captions": {
+        "panorama": "A brown tabby cat sits on top of a white toilet with the lid up , looking directly at the camera. The toilet is placed on a white tiled floor . Behind the toilet, the wall is in disrepair with peeling blue paint , and a vertical strip of blue tiles runs along the corner. To the right, a shower curtain with a colorful pattern of butterflies is visible.",
+        "sa2va_orig": "A cat is sitting on a toilet . The toilet is placed on the floor . A curtain is hanging from the wall-tile .",
+        "sa2va_ft": "In a bathroom with a worn blue-painted wall and a white tiled floor , a curious brown and black cat sits on the closed lid of a white toilet . To the right, a shower curtain decorated with a pattern of multicolored butterflies hangs, partially revealing some shower area with blue tiles ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__1223_xD8VN2r_h2s_00000614",
+      "image_file": "images/VIPSeg__1223_xD8VN2r_h2s_00000614.jpg",
+      "captions": {
+        "panorama": "A vibrant fruit stall is stacked high with a wide variety of fresh produce. In the foreground, a large, pyramid-shaped pile of bright oranges sits next to a large bunch of dark purple grapes . To the left, a man in a blue t-shirt stands behind a large bunch of green grapes . The background is dominated by towering stacks of red and green apples",
+        "sa2va_orig": "A man in a blue shirt stands in front of a fruit stand with a variety of fruits and vegetables . Grapes , oranges , apples , pomegranates , and other fruits are visible.",
+        "sa2va_ft": "A man in a blue t-shirt stands behind a large display of colorful fruits ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__1235_POaFtbFl_nM_00000032",
+      "image_file": "images/VIPSeg__1235_POaFtbFl_nM_00000032.jpg",
+      "captions": {
+        "panorama": "A person with long blonde hair, wearing a light-colored cardigan over dark pants, stands with their back to the camera, facing a large office printer and copier machine . The person is holding a stack of papers and appears to be placing them into the machine . The machine is situated in a room with a two-toned wall , a dark floor , and an open door on the left that has a chair partially visible behind it.",
+        "sa2va_orig": "A woman in a white sweater and black pants is standing next to a printer , holding paper . The chair and wall are positioned on the floor .",
+        "sa2va_ft": "A person with long hair, wearing a light gray sweater and dark pants , is standing on a dark carpeted floor and looking at a large office printer . The printer is placed against a beige wall with a dark blue stripe . To the left, a partially open white door is visible, and a framed picture hangs on the wall."
+      }
+    },
+    {
+      "image_id": "VIPSeg__1246_EUEjDJqzdOo_00000182",
+      "image_file": "images/VIPSeg__1246_EUEjDJqzdOo_00000182.jpg",
+      "captions": {
+        "panorama": "A man in a red short-sleeved shirt is demonstrating a white toilet lock , holding it up to a white ceramic toilet with the seat up . The toilet is in a bathroom with white wall , a wooden door on the right, and a vertical mirror on the left. A small, silver metallic pipe is visible next to the toilet , and a silver metallic flush button is visible on the top left corner of the image.",
+        "sa2va_orig": "A man in a red shirt is standing next to a white toilet that is attached to the wall . He is holding a toilet seat and demonstrating how to install it.",
+        "sa2va_ft": "A man in a red shirt is holding a white toilet seat protector in his hand while standing next to a white toilet that has its lid up. The bathroom has a white wall , a wooden door , and a glass panel . A small trash can is visible on the floor ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__1655_scluLCGBtFI_00005988",
+      "image_file": "images/VIPSeg__1655_scluLCGBtFI_00005988.jpg",
+      "captions": {
+        "panorama": "From a high-angle, wide shot, the large wooden deck of a cruise ship is bustling with activity under a partly cloudy sky . In the center of the deck, a rectangular swimming pool is surrounded by numerous lounge chairs",
+        "sa2va_orig": "A large cruise ship with a pool on the deck is surrounded by people walking and sitting on deck chairs . There is a blue sky with a few clouds in the background.",
+        "sa2va_ft": "On a cruise ship with a large screen and a red and white sculpture at the top, numerous people are enjoying the day under a partly cloudy sky . The main deck features a large swimming pool surrounded by rows of empty lounge chairs . On the upper decks , more people relax near the railings . At the bottom of a wide staircase on the right, a group of four people are gathered, while in the foreground, a person in a black t-shirt carries a green backpack . The bottom left corner features a blue-tiled hot tub ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__183_8Rpdn-7CEGs_00000138",
+      "image_file": "images/VIPSeg__183_8Rpdn-7CEGs_00000138.jpg",
+      "captions": {
+        "panorama": "A small, grey and black striped cat walks on a brown wooden floor next to a white wall . A bright orange balloon is floating nearby.",
+        "sa2va_orig": "A cat is visible in the image. The cat is walking on a wooden floor.",
+        "sa2va_ft": "A small, grey tabby cat with a black-tipped tail is walking on a brown, wooden floor next to a white wall . The cat is looking at an orange ball that is on the floor ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__2194_---rrlgSY48_00000425",
+      "image_file": "images/VIPSeg__2194_---rrlgSY48_00000425.jpg",
+      "captions": {
+        "panorama": "A scenic waterfall cascades over dark, layered rock formations into a pool of clear, turquoise water . The waterfall is flanked by lush green trees and dense foliage , creating a vibrant natural setting. In the foreground, a rocky bank lines the edge of the water .",
+        "sa2va_orig": "A waterfall cascades down a rock face into a pool of water surrounded by rocks and trees .",
+        "sa2va_ft": "A powerful waterfall cascades over a dark, rugged rock face , plunging into a clear, turquoise pool surrounded by a rocky shoreline and vibrant green foliage ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__2235_9qtZy4A5W0Q_00000392",
+      "image_file": "images/VIPSeg__2235_9qtZy4A5W0Q_00000392.jpg",
+      "captions": {
+        "panorama": "A white helicopter hovers in the blue sky , carrying a red rescue basket . The trees frame the image in the corners.",
+        "sa2va_orig": "A person is inside a helicopter . The helicopter is flying over the sky .",
+        "sa2va_ft": "A white helicopter hovers in a blue sky , lowering a red basket for a rescue operation, with the foliopedia of trees in the background."
+      }
+    },
+    {
+      "image_id": "VIPSeg__2272__7mk5DtkhMs_00000032",
+      "image_file": "images/VIPSeg__2272__7mk5DtkhMs_00000032.jpg",
+      "captions": {
+        "panorama": "A scenic waterfall cascades over mossy rocks into a clear, turquoise pool , framed by lush green trees and dappled sunlight.",
+        "sa2va_orig": "A beautiful waterfall flows into a tranquil lake , surrounded by tree s and rock s.",
+        "sa2va_ft": "A powerful waterfall cascades over a moss-covered rock face into a calm, greenish pool below, surrounded by lush, green trees ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__2289_cnZjjNYsrtw_00000002",
+      "image_file": "images/VIPSeg__2289_cnZjjNYsrtw_00000002.jpg",
+      "captions": {
+        "panorama": "A man in a plaid shirt rides a white horse along a road next to a large white and red bus , with trees and three cars and two people in the background.",
+        "sa2va_orig": "A man is riding a horse on a busy road . The horse is running alongside a bus . A car is also driving on the same road.",
+        "sa2va_ft": "A man in a plaid shirt and jeans rides a white horse with a colorful saddle on a paved road next to a large red and white bus . In the background, a white car , a motorcycle , and two people are visible, along with a green billboard and trees under a cloudy sky ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__2301_hVTk6JQNAnA_00000392",
+      "image_file": "images/VIPSeg__2301_hVTk6JQNAnA_00000392.jpg",
+      "captions": {
+        "panorama": "A bald man in a dark gray hoodie stands in a bathroom, holding a blue box of baking soda . The man is positioned between a white door frame and a white-framed window . To the left, a white toilet has a decorative black object and a small, patterned box on its tank. A small, dark rug is on the light-colored floor .",
+        "sa2va_orig": "A man in a hoodie is standing in a bathroom, holding a toothbrush . He is looking at the toothbrush, possibly preparing to brush his teeth. The bathroom features a toilet and a window .",
+        "sa2va_ft": "A bald man in a dark grey hoodie stands in a bathroom with light green walls and a white ceiling , holding a blue box of baking soda . Behind him is a white window , a patterned shower curtain , a white door , a white cabinet , and a white toilet where a decorative box and a small box are placed."
+      }
+    },
+    {
+      "image_id": "VIPSeg__2353_s_rXQJoGc1U_00000146",
+      "image_file": "images/VIPSeg__2353_s_rXQJoGc1U_00000146.jpg",
+      "captions": {
+        "panorama": "The image shows a person in a grey snowsuit with skis on their feet captured mid-air above a large crevice in the ice . The sky is cloudy with patches of blue, and a snow-covered mountain peak is visible in the distance.",
+        "sa2va_orig": "A person is seen playing with skis in mid-air over a river . The skier is flying over the snow y landscape. The sky is visible over the person, skis, river, and snow.",
+        "sa2va_ft": "A skier on a pair of skis flies through the air, having launched off a snowy crevasse . The skier is captured upside down against a dramatic cloudy sky , with vast snow-covered mountains in the distance. A river of ice can be seen below the skier ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__2373_y1irKODFDGo_00000422",
+      "image_file": "images/VIPSeg__2373_y1irKODFDGo_00000422.jpg",
+      "captions": {
+        "panorama": "In a nighttime, snowy scene, a light-colored bus with a yellow stripe is parked on a snow-covered road . In an unusual and strenuous effort, a group of four people are pushing the back of the bus from behind. In the background, the dark outlines of buildings and the branches of a tree are visible, with a street lamp providing some ambient light.",
+        "sa2va_orig": "A group of people are pushing a bus stuck in the snow .",
+        "sa2va_ft": "A large white and yellow bus is stuck on its rear wheels in the snow at night. In the foreground, a person in a red snowsuit is visible, and a group of people are gathered around the back of the bus, seemingly trying to help. In the background, the blurry lights and buildings can be seen."
+      }
+    },
+    {
+      "image_id": "VIPSeg__391_kjsCYFr-aqU_00000302",
+      "image_file": "images/VIPSeg__391_kjsCYFr-aqU_00000302.jpg",
+      "captions": {
+        "panorama": "A woman with long, wavy brown hair, wearing a light blue shirt, stands in profile facing towards the right of the image. She is positioned in front of a light-colored wall with vertical sections and a dark-framed door .",
+        "sa2va_orig": "A woman with long brown hair is wearing a white shirt and standing next to a wall .",
+        "sa2va_ft": "A person with long, wavy brown hair is seen from behind, wearing a light blue shirt. They are standing in front of a light beige wall and a dark window ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__444_NlIgZLfdpQQ_00000318",
+      "image_file": "images/VIPSeg__444_NlIgZLfdpQQ_00000318.jpg",
+      "captions": {
+        "panorama": "On a green grass field , a black bull walks in front of a white soccer goal . In the background, a man in a blue jacket , a man in a red and white striped shirt , and a man in a white shirt and red pants are watching the bull . The field is enclosed by a dark green fence in the foreground and background.",
+        "sa2va_orig": "a black cow walking on a soccer field .",
+        "sa2va_ft": "On a green grass field enclosed by a green metal fence , a large black bull approaches a white soccer goal . In the background, a man is photographing the scene, while a person in red pants and a person in a striped shirt stand nearby. The white soccer goal is positioned in front of a dark green net and a line of trees ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__584_ZJowLn8tkBE_00002875",
+      "image_file": "images/VIPSeg__584_ZJowLn8tkBE_00002875.jpg",
+      "captions": {
+        "panorama": "On a paved road , a man in a black outfit runs past a series of white rectangular blocks that have been taped across the lanes. In the background, a black car with its trunk open is parked on the pavement , with an orange traffic cone nearby. The scene is set in a grassy area with lush green trees and a building with a brick tower in the distance, all under a hazy sky .",
+        "sa2va_orig": "A man is walking on a street with white boxes and a car nearby. In the background, there are trees , a fence , and a clock tower visible.",
+        "sa2va_ft": "A man in a black t-shirt and pants runs across a white-striped crosswalk on a paved road , near a black car with its trunk open and an orange traffic cone . The scene is set in a suburban area, with a concrete sidewalk on both the left and right, red flowers in a small garden , and trees and houses in the background, all under a clear sky ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__709_S9b4zzhzYXQ_00000033",
+      "image_file": "images/VIPSeg__709_S9b4zzhzYXQ_00000033.jpg",
+      "captions": {
+        "panorama": "A long blue electric locomotive with the number 09430 is stopped on one of the multiple parallel railroad tracks that fill the middle of the image, with a yellow and black electric locomotive visible on the far right. The tracks are set in a station with a paved brick platform in the foreground, a small concrete building on the left, a roofed structure behind it, a fence , and green trees under a white sky in the background.",
+        "sa2va_orig": "The image depicts a blue train on a railroad at a train station. The platform can be seen beside the tracks.",
+        "sa2va_ft": "A long blue electric train with white roof is standing on the railroad tracks at a station. A yellow train is partially visible on an adjacent track. The station platform is made of tiled walkway with a sand strip along the edge and a metal handrail . In the background, a station building , a metal fence , and green trees can be seen under the sky ."
+      }
+    },
+    {
+      "image_id": "VIPSeg__831_LyfG0y8J4OM_00000738",
+      "image_file": "images/VIPSeg__831_LyfG0y8J4OM_00000738.jpg",
+      "captions": {
+        "panorama": "A person wearing a blue life vest is climbing a green inflatable tube into a large inflatable water park structure that includes a white water slide . The structure is floating in the calm water . In the background, a multi-storey building and a smaller house sit along the distant shore, separated by a pier . A boat is also visible on the water . The sky is clear.",
+        "sa2va_orig": "A woman wearing a blue life jacket is standing on an inflatable raft in the water , having fun and enjoying the sunny day. In the background, there is a large white building .",
+        "sa2va_ft": "A person wearing a blue life jacket stands in the water behind a green inflatable raft . A large white and blue inflatable water park structure is visible in the background, with a white sky above it and a distant building on the horizon."
+      }
+    },
+    {
+      "image_id": "VIPSeg__887_5uI8oVt4BIc_00000842",
+      "image_file": "images/VIPSeg__887_5uI8oVt4BIc_00000842.jpg",
+      "captions": {
+        "panorama": "A woman with short blonde hair and sunglasses is riding on a white and green paddle boat on a lake . The paddle boat is docked next to a wooden platform where a eight green and white paddle boats are lined up. In the background, a large building with a green and white striped canopy is visible, and a eighteen people are enjoying the day. A person wearing a hat is rowing a boat on the lake . The docked boats are floating in front of a line of trees under a clear sky .",
+        "sa2va_orig": "A woman with sunglasses is sitting on a paddle boat on a river , enjoying the scenery. In the background, there is a building with a docked boat .",
+        "sa2va_ft": "A woman with short blonde hair and sunglasses is seated in a paddle boat on a body of water . The water is calm and reflects the cloudy sky . Along the dock , several other paddle boats are moored. In the background, a large boathouse with a tiled roof is visible, where a group of people are gathered under a covered area . A green and white gazebo stands to the right, and lush green trees line the horizon."
+      }
+    },
+    {
+      "image_id": "VIPSeg__929_3VxMgfRcgp8_00000017",
+      "image_file": "images/VIPSeg__929_3VxMgfRcgp8_00000017.jpg",
+      "captions": {
+        "panorama": "A large, rustic wooden waterwheel is partially submerged in the calm, dark river . The wheel is attached to a wooden platform that extends over the river . The scene is set in a lush, green environment with trees and bushes lining the far side of the river. In the foreground, a patch of bright green grass is visible.",
+        "sa2va_orig": "The image shows water with a tree beside it. There is a fence on the grass .",
+        "sa2va_ft": "A weathered wooden waterwheel , with its various metal and wooden vanes and buckets , is situated on the right bank of a calm river . The river is surrounded by lush green trees and a grassy bank in the foreground."
+      }
+    }
+  ]
+}
